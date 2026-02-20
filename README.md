@@ -1,16 +1,24 @@
-# salary_management_kata
+# Incubyte Salary Management Kata
 
-A new Flutter project.
+## Architecture
+- Clean Architecture (Data + Presentation)
+- BLoC for State Management
+- SQLite for persistence
 
-## Getting Started
+## Features
+- Add Employee
+- Edit Employee
+- Delete Employee
+- Form validation
+- Loading states
 
-This project is a starting point for a Flutter application.
+## TDD
+- Unit test for model
+- Bloc test with mocked repository
 
-A few resources to get you started if this is your first Flutter project:
+## Run Instructions
+flutter pub get
+flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Test
+flutter test
